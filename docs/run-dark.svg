@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 888 279" width="888" height="279" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">
+<rect x="0.5" y="0.5" width="887" height="278" rx="10" fill="#11151d" stroke="#2a313c"/>
+<text x="24.0" y="39" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#8b93a3">$</text>
+<text x="40.8" y="39" textLength="529.2" lengthAdjust="spacingAndGlyphs" fill="#e6e9ef" font-weight="700">usagewise run codex "Write bowling.py so that its tests pass" \</text>
+<text x="74.4" y="60" textLength="378.0" lengthAdjust="spacingAndGlyphs" fill="#e6e9ef" font-weight="700">--check "python3 -m unittest bowling_test.py"</text>
+<text x="24.0" y="102" textLength="294.0" lengthAdjust="spacingAndGlyphs" fill="#e6e9ef">[usagewise] gpt-6-luna tries first.</text>
+<text x="24.0" y="144" textLength="453.6" lengthAdjust="spacingAndGlyphs" fill="#e6e9ef">Implemented scoring and roll validation in bowling.py.</text>
+<text x="24.0" y="165" textLength="470.4" lengthAdjust="spacingAndGlyphs" fill="#e6e9ef">python3 -m unittest bowling_test.py passes all 16 tests.</text>
+<text x="24.0" y="207" textLength="630.0" lengthAdjust="spacingAndGlyphs" fill="#e6e9ef">Skipped broader edge-case checks beyond the supplied suite; no known risks.</text>
+<text x="24.0" y="249" textLength="646.8" lengthAdjust="spacingAndGlyphs" fill="#e6e9ef" font-weight="700">[usagewise] Done by gpt-6-luna: "python3 -m unittest bowling_test.py" passes.</text>
+</svg>

@@ -1,0 +1,23 @@
+{
+  "name": "usagewise",
+  "version": "1.0.0",
+  "description": "Use less of your Claude Code and Codex limits, without repeating yourself.",
+  "license": "MIT",
+  "repository": "github:shieldsdigitalventures/usagewise",
+  "bin": "bin/usagewise",
+  "files": [
+    "bin",
+    "src",
+    "skills",
+    "agents",
+    "hooks",
+    ".claude-plugin",
+    ".codex-plugin"
+  ],
+  "engines": {
+    "node": ">=20.10"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}

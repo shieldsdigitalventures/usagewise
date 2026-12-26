@@ -1,0 +1,25 @@
+#!/usr/bin/env node
+// Started with npx there is no command of that name afterwards, so what we print has to be the whole line. Not in what we quote.
+const whole = (text) =>
+  process.env.npm_command === 'exec' && !['notes', 'ask', 'batch', 'digest'].includes(process.argv[2])
+    ? text.replace(
+        /\busagewise (?=(?:check|tune|run|notes|find|setup|ask|batch|digest|help)\b(?! has| is))/g,
+        'npx -y github:shieldsdigitalventures/usagewise '
+      )
+    : text
+
+Promise.all([import('../src/cli.mjs'), import('../src/look.mjs'), import('../src/local/safe.mjs')]).then(
+  ([{ main }, { busy }, { terminalSafe }]) =>
+    main(process.argv.slice(2))
+      .finally(() => busy())
+      .then((text) => text && process.stdout.write(whole(text.endsWith('\n') ? text : `${text}\n`)))
+      .catch((error) => {
+        const why = { ENOENT: 'is not there', EISDIR: 'is a folder', EACCES: 'cannot be opened', EPERM: 'cannot be opened' }[
+          error.code
+        ]
+        process.stderr.write(
+          whole(`usagewise: ${terminalSafe(why ? `${error.path ?? 'What you named'} ${why}.` : error.message)}\n`)
+        )
+        process.exitCode = 2
+      })
+)

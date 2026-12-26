@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 226" width="760" height="226" role="img" aria-label="A real change, the whole chat, 13 changes in open-source projects: 76% of the cost, margin 68 to 84. A change done by a helper, 17 changes in open-source projects: 80% of the cost, margin 67 to 96. A small job from a script, 49 jobs with “usagewise run”: 53% of the cost, margin 48 to 57." font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15">
+<text x="268" y="18" fill="#666666">Cost with Usagewise</text>
+<text x="668" y="18" fill="#666666" text-anchor="end">without: 100%</text>
+<text x="0" y="53" fill="#191919" font-weight="600">A real change, the whole chat</text>
+<text x="0" y="73" fill="#666666">13 changes in open-source projects</text>
+<rect x="268" y="43" width="400" height="26" rx="4" fill="#e9e9e9"/>
+<rect x="268" y="43" width="304" height="26" rx="4" fill="#257de0"/>
+<path d="M540 77H604M540 73v8M604 73v8" stroke="#666666" stroke-width="1.5"/>
+<text x="682" y="62" fill="#191919" font-size="18" font-weight="600">76%</text>
+<text x="0" y="115" fill="#191919" font-weight="600">A change done by a helper</text>
+<text x="0" y="135" fill="#666666">17 changes in open-source projects</text>
+<rect x="268" y="105" width="400" height="26" rx="4" fill="#e9e9e9"/>
+<rect x="268" y="105" width="320" height="26" rx="4" fill="#257de0"/>
+<path d="M536 139H652M536 135v8M652 135v8" stroke="#666666" stroke-width="1.5"/>
+<text x="682" y="124" fill="#191919" font-size="18" font-weight="600">80%</text>
+<text x="0" y="177" fill="#191919" font-weight="600">A small job from a script</text>
+<text x="0" y="197" fill="#666666">49 jobs with “usagewise run”</text>
+<rect x="268" y="167" width="400" height="26" rx="4" fill="#e9e9e9"/>
+<rect x="268" y="167" width="212" height="26" rx="4" fill="#257de0"/>
+<path d="M460 201H496M460 197v8M496 197v8" stroke="#666666" stroke-width="1.5"/>
+<text x="682" y="186" fill="#191919" font-size="18" font-weight="600">53%</text>
+</svg>

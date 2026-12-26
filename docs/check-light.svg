@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 888 489" width="888" height="489" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">
+<rect x="0.5" y="0.5" width="887" height="488" rx="10" fill="#f6f8fa" stroke="#d8dee4"/>
+<text x="24.0" y="39" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#656d76">$</text>
+<text x="40.8" y="39" textLength="218.4" lengthAdjust="spacingAndGlyphs" fill="#1f2328" font-weight="700">usagewise check --days 365</text>
+<text x="24.0" y="81" textLength="252.0" lengthAdjust="spacingAndGlyphs" fill="#1f2328" font-weight="700">Last 365 days on this computer</text>
+<text x="24.0" y="102" textLength="630.0" lengthAdjust="spacingAndGlyphs" fill="#1f2328">Shares are by API price. In our logs the Codex limit moved with that price.</text>
+<text x="24.0" y="144" textLength="92.4" lengthAdjust="spacingAndGlyphs" fill="#1f2328" font-weight="700">Claude Code</text>
+<text x="133.2" y="144" textLength="436.8" lengthAdjust="spacingAndGlyphs" fill="#656d76">43 chats and helpers, 3,426 steps, shortened 8 times</text>
+<text x="40.8" y="186" textLength="50.4" lengthAdjust="spacingAndGlyphs" fill="#1f2328">Reread</text>
+<text x="133.2" y="186" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#1f2328" font-weight="700">55%</text>
+<rect x="183.6" y="174" width="138.6" height="14" rx="2" fill="#257de0"/>
+<text x="351.6" y="186" textLength="252.0" lengthAdjust="spacingAndGlyphs" fill="#656d76">the chat so far, on every step</text>
+<text x="40.8" y="207" textLength="67.2" lengthAdjust="spacingAndGlyphs" fill="#1f2328">Start-up</text>
+<text x="133.2" y="207" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#1f2328" font-weight="700">23%</text>
+<rect x="183.6" y="195" width="58.800000000000004" height="14" rx="2" fill="#257de0"/>
+<text x="351.6" y="207" textLength="378.0" lengthAdjust="spacingAndGlyphs" fill="#656d76">about 32,000 tokens a chat, on every step too</text>
+<text x="40.8" y="228" textLength="67.2" lengthAdjust="spacingAndGlyphs" fill="#1f2328">New text</text>
+<text x="133.2" y="228" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#1f2328" font-weight="700">12%</text>
+<rect x="183.6" y="216" width="29.400000000000002" height="14" rx="2" fill="#257de0"/>
+<text x="351.6" y="228" textLength="260.4" lengthAdjust="spacingAndGlyphs" fill="#656d76">files, command output, messages</text>
+<text x="40.8" y="249" textLength="58.8" lengthAdjust="spacingAndGlyphs" fill="#1f2328">Written</text>
+<text x="133.2" y="249" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#1f2328" font-weight="700">11%</text>
+<rect x="183.6" y="237" width="25.200000000000003" height="14" rx="2" fill="#257de0"/>
+<text x="351.6" y="249" textLength="100.8" lengthAdjust="spacingAndGlyphs" fill="#656d76">by the model</text>
+<text x="40.8" y="291" textLength="67.2" lengthAdjust="spacingAndGlyphs" fill="#1f2328">By model</text>
+<text x="141.6" y="291" textLength="453.6" lengthAdjust="spacingAndGlyphs" fill="#656d76">claude-opus-4-6 80%, claude-sonnet-4-6 12%, another 8%</text>
+<text x="40.8" y="333" textLength="16.8" lengthAdjust="spacingAndGlyphs" fill="#1f2328">1.</text>
+<text x="66.0" y="333" textLength="117.6" lengthAdjust="spacingAndGlyphs" fill="#1f2328" font-weight="700">Start smaller.</text>
+<text x="192.0" y="333" textLength="655.2" lengthAdjust="spacingAndGlyphs" fill="#1f2328">A chat starts at 32,000 tokens before you type much, and every step reads that</text>
+<text x="66.0" y="354" textLength="781.2" lengthAdjust="spacingAndGlyphs" fill="#1f2328">again. Run usagewise tune to see what each plugin and connector adds and which ones you never</text>
+<text x="66.0" y="375" textLength="33.6" lengthAdjust="spacingAndGlyphs" fill="#1f2328">use.</text>
+<text x="40.8" y="417" textLength="16.8" lengthAdjust="spacingAndGlyphs" fill="#1f2328">2.</text>
+<text x="66.0" y="417" textLength="252.0" lengthAdjust="spacingAndGlyphs" fill="#1f2328" font-weight="700">Start a new chat for each job.</text>
+<text x="326.4" y="417" textLength="520.8" lengthAdjust="spacingAndGlyphs" fill="#1f2328">One chat with 554 steps used 32% of it all, because every step</text>
+<text x="66.0" y="438" textLength="789.6" lengthAdjust="spacingAndGlyphs" fill="#1f2328">reads the whole chat again. The smaller a new chat starts, the more this saves. The notes from</text>
+<text x="66.0" y="459" textLength="235.2" lengthAdjust="spacingAndGlyphs" fill="#1f2328">the last chat stay in reach.</text>
+</svg>

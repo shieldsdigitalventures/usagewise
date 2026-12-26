@@ -1,0 +1,9 @@
+{"way":"opus:medium","job":"affine-cipher","programs":7,"planted":28,"found":28,"wrong":0,"answered":true,"dollars":0.18401859999999998,"written":2587,"seconds":25}
+{"way":"opus:high","job":"affine-cipher","programs":7,"planted":28,"found":28,"wrong":0,"answered":true,"dollars":0.15419159999999998,"written":2954,"seconds":28}
+{"way":"opus:medium","job":"dot-dsl","programs":7,"planted":28,"found":28,"wrong":0,"answered":true,"dollars":0.2000082,"written":4431,"seconds":40}
+{"way":"opus:high","job":"dot-dsl","programs":7,"planted":28,"found":28,"wrong":0,"answered":true,"dollars":0.2130582,"written":5307,"seconds":45}
+{"way":"opus:medium","job":"poker","programs":7,"planted":28,"found":28,"wrong":0,"answered":true,"dollars":0.17288520000000002,"written":2979,"seconds":29}
+{"way":"opus:max","job":"affine-cipher","programs":7,"planted":28,"found":28,"wrong":0,"answered":true,"dollars":1.3077455999999998,"written":44334,"seconds":316}
+{"way":"opus:high","job":"poker","programs":7,"planted":28,"found":28,"wrong":0,"answered":true,"dollars":0.2021162,"written":4601,"seconds":40}
+{"way":"opus:max","job":"dot-dsl","programs":7,"planted":28,"found":28,"wrong":0,"answered":true,"dollars":1.7166949999999999,"written":61910,"seconds":462}
+{"way":"opus:max","job":"poker","programs":7,"planted":28,"found":28,"wrong":0,"answered":true,"dollars":2.7043704,"written":95045,"seconds":800}

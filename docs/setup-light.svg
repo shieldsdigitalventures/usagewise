@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 888 531" width="888" height="531" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">
+<rect x="0.5" y="0.5" width="887" height="530" rx="10" fill="#f6f8fa" stroke="#d8dee4"/>
+<text x="24.0" y="39" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#656d76">$</text>
+<text x="40.8" y="39" textLength="126.0" lengthAdjust="spacingAndGlyphs" fill="#1f2328" font-weight="700">usagewise setup</text>
+<text x="24.0" y="81" textLength="210.0" lengthAdjust="spacingAndGlyphs" fill="#1f2328" font-weight="700">This computer, port 11434</text>
+<text x="40.8" y="123" textLength="42.0" lengthAdjust="spacingAndGlyphs" fill="#656d76">Model</text>
+<text x="225.6" y="123" textLength="50.4" lengthAdjust="spacingAndGlyphs" fill="#656d76">Quotes</text>
+<text x="410.4" y="123" textLength="50.4" lengthAdjust="spacingAndGlyphs" fill="#656d76">Labels</text>
+<text x="612.0" y="123" textLength="33.6" lengthAdjust="spacingAndGlyphs" fill="#656d76">Time</text>
+<text x="40.8" y="144" textLength="84.0" lengthAdjust="spacingAndGlyphs" fill="#1f2328">gemma4:31b</text>
+<text x="242.4" y="144" textLength="33.6" lengthAdjust="spacingAndGlyphs" fill="#1f2328">100%</text>
+<rect x="301.2" y="132" width="84" height="14" rx="2" fill="#257de0"/>
+<text x="435.6" y="144" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#1f2328">96%</text>
+<rect x="486" y="132" width="79.8" height="14" rx="2" fill="#257de0"/>
+<text x="603.6" y="144" textLength="42.0" lengthAdjust="spacingAndGlyphs" fill="#1f2328">6.9 s</text>
+<text x="670.8" y="144" textLength="126.0" lengthAdjust="spacingAndGlyphs" fill="#1f2328" font-weight="700">careful reading</text>
+<text x="40.8" y="165" textLength="159.6" lengthAdjust="spacingAndGlyphs" fill="#1f2328">muse-glimmer:latest</text>
+<text x="242.4" y="165" textLength="33.6" lengthAdjust="spacingAndGlyphs" fill="#1f2328">100%</text>
+<rect x="301.2" y="153" width="84" height="14" rx="2" fill="#257de0"/>
+<text x="435.6" y="165" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#1f2328">96%</text>
+<rect x="486" y="153" width="79.8" height="14" rx="2" fill="#257de0"/>
+<text x="595.2" y="165" textLength="50.4" lengthAdjust="spacingAndGlyphs" fill="#1f2328">52.1 s</text>
+<text x="670.8" y="165" textLength="84.0" lengthAdjust="spacingAndGlyphs" fill="#656d76">not chosen</text>
+<text x="40.8" y="186" textLength="126.0" lengthAdjust="spacingAndGlyphs" fill="#1f2328">qwen3.8:27b-mlx</text>
+<text x="250.8" y="186" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#1f2328">97%</text>
+<rect x="301.2" y="174" width="79.8" height="14" rx="2" fill="#257de0"/>
+<text x="435.6" y="186" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#1f2328">83%</text>
+<rect x="486" y="174" width="71.4" height="14" rx="2" fill="#257de0"/>
+<text x="603.6" y="186" textLength="42.0" lengthAdjust="spacingAndGlyphs" fill="#1f2328">6.6 s</text>
+<text x="670.8" y="186" textLength="84.0" lengthAdjust="spacingAndGlyphs" fill="#656d76">not chosen</text>
+<text x="40.8" y="207" textLength="84.0" lengthAdjust="spacingAndGlyphs" fill="#1f2328">gemma4:26b</text>
+<text x="250.8" y="207" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#1f2328">97%</text>
+<rect x="301.2" y="195" width="79.8" height="14" rx="2" fill="#257de0"/>
+<text x="435.6" y="207" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#1f2328">88%</text>
+<rect x="486" y="195" width="75.60000000000001" height="14" rx="2" fill="#257de0"/>
+<text x="603.6" y="207" textLength="42.0" lengthAdjust="spacingAndGlyphs" fill="#1f2328">2.0 s</text>
+<text x="670.8" y="207" textLength="134.4" lengthAdjust="spacingAndGlyphs" fill="#1f2328" font-weight="700">everyday reading</text>
+<text x="40.8" y="228" textLength="126.0" lengthAdjust="spacingAndGlyphs" fill="#1f2328">qwen3.6:35b-a3b</text>
+<text x="250.8" y="228" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#1f2328">86%</text>
+<rect x="301.2" y="216" width="71.4" height="14" rx="2" fill="#257de0"/>
+<text x="435.6" y="228" textLength="25.2" lengthAdjust="spacingAndGlyphs" fill="#1f2328">67%</text>
+<rect x="486" y="216" width="54.6" height="14" rx="2" fill="#257de0"/>
+<text x="603.6" y="228" textLength="42.0" lengthAdjust="spacingAndGlyphs" fill="#1f2328">1.6 s</text>
+<text x="670.8" y="228" textLength="84.0" lengthAdjust="spacingAndGlyphs" fill="#656d76">not chosen</text>
+<text x="40.8" y="270" textLength="697.2" lengthAdjust="spacingAndGlyphs" fill="#1f2328">muse-glimmer:latest thinks before every answer, so it gets more room and more time.</text>
+<text x="24.0" y="312" textLength="840.0" lengthAdjust="spacingAndGlyphs" fill="#1f2328">Quotes: how many of the lines that answer 20 questions it found and copied exactly. Labels: how many</text>
+<text x="24.0" y="333" textLength="798.0" lengthAdjust="spacingAndGlyphs" fill="#1f2328">of 24 messages it labelled right. Time: for one question. The last column is the job each model</text>
+<text x="24.0" y="354" textLength="798.0" lengthAdjust="spacingAndGlyphs" fill="#1f2328">gets. A model needs 70% to be used. The texts are made up and yours can be harder, so check the</text>
+<text x="24.0" y="375" textLength="117.6" lengthAdjust="spacingAndGlyphs" fill="#1f2328">first answers.</text>
+<text x="24.0" y="417" textLength="50.4" lengthAdjust="spacingAndGlyphs" fill="#1f2328" font-weight="700">Ready.</text>
+<text x="82.8" y="417" textLength="756.0" lengthAdjust="spacingAndGlyphs" fill="#1f2328">gemma4:26b on this computer reads up to 60,000 characters at once. Try it on something you</text>
+<text x="24.0" y="438" textLength="42.0" lengthAdjust="spacingAndGlyphs" fill="#1f2328">know:</text>
+<text x="40.8" y="459" textLength="361.2" lengthAdjust="spacingAndGlyphs" fill="#1f2328">usagewise ask "what failed?" --file big.log</text>
+<text x="24.0" y="501" textLength="840.0" lengthAdjust="spacingAndGlyphs" fill="#1f2328">When a missed line would cost you, add --careful. Then gemma4:31b reads it, in about 7 s a question.</text>
+</svg>

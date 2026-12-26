@@ -1,0 +1,11 @@
+{
+  "measured": "one-word chats, claude -p, Claude Code 2.1.358, tokens of the first request",
+  "newUserHaiku": 19861,
+  "newUserHaikuSmaller": 12552,
+  "newUserOpus": 19315,
+  "newUserOpusSmaller": 12006,
+  "ourServerHaiku": 44959,
+  "ourServerHaikuShortSkills": 40607,
+  "ourServerHaikuNoPluginsOrConnectors": 20644,
+  "ourServerHaikuNineTools": 14519
+}

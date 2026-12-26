@@ -1,0 +1,14 @@
+{
+  "name": "usagewise",
+  "owner": {
+    "name": "Shields Digital Ventures"
+  },
+  "plugins": [
+    {
+      "name": "usagewise",
+      "source": "./",
+      "description": "Use less of your Claude Code and Codex limits, without repeating yourself."
+    }
+  ],
+  "description": "Use less of your Claude Code and Codex limits, without repeating yourself."
+}
