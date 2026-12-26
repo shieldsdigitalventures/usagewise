@@ -244,13 +244,13 @@ export const fastMode = (claude) =>
     : /^[ \t]*service_tier[ \t]*=[ \t]*["'](?:fast|priority)["']/m.test(tables(text(codexConfig())).split(/^[ \t]*\[/m)[0])
 
 /**
- * The lines for one tool: where usage went, then only the advice its numbers call for.
+ * What there is to say about one tool: where usage went, then only the advice its numbers call for. Nothing without chats.
  * `tuned`: when tune changed the settings. `installed`: when Usagewise came to this tool. `saved`: the chats with notes. `fast`: fast mode is on.
  */
-export function report(name, all, { tuned, installed, saved, fast } = {}) {
+export function facts(name, all, { tuned, installed, saved, fast } = {}) {
   const chats = all.filter(({ steps }) => steps > 0)
   if (chats.length === 0) {
-    return []
+    return
   }
   const own = chats.filter(({ helper, lean }) => !helper && !lean) // jobs that load next to nothing say nothing about a new chat
   const starts = [true, false].map((after) =>
@@ -373,7 +373,7 @@ export function report(name, all, { tuned, installed, saved, fast } = {}) {
     ['New text', 'added', 'files, command output, messages'],
     ['Written', 'output', `by the model${thinking ? `, ${Math.round(100 * thinking)}% of it thinking` : ''}`]
   ]
-    .map(([label, key, what]) => ({ label, what, used: sum(chats.map((chat) => chat[key])) }))
+    .map(([label, key, what]) => ({ label, what, used: sum(chats.map((chat) => chat[key])) / total }))
     .toSorted((a, b) => b.used - a.used)
   const steps = sum(chats.map((chat) => chat.steps))
   const more = [
@@ -391,16 +391,33 @@ export function report(name, all, { tuned, installed, saved, fast } = {}) {
         ]
       : [])
   ]
+  return {
+    name,
+    size: `${many(chats.length, 'chat')} and helpers, ${many(steps, 'step')}, shortened ${many(shrinks.length, 'time')}`,
+    parts,
+    more,
+    unknown: unknown.map(({ key }) => `No price is known for ${key}, so it is counted like ${priceOf(key).like}.`),
+    advice
+  }
+}
+
+/** The same as lines for a terminal. */
+export function report(...about) {
+  const found = facts(...about)
+  if (!found) {
+    return []
+  }
+  const { name, size, parts, more, unknown, advice } = found
   return [
-    `${bold(name)}  ${dim(`${many(chats.length, 'chat')} and helpers, ${many(steps, 'step')}, shortened ${many(shrinks.length, 'time')}`)}`,
+    `${bold(name)}  ${dim(size)}`,
     '',
     ...table(
-      parts.map(({ label, what, used }) => [label, bold(share(used)), ...(roomy ? [bar(used / total)] : []), dim(what)]),
+      parts.map(({ label, what, used }) => [label, bold(`${Math.round(100 * used)}%`), ...(roomy ? [bar(used)] : []), dim(what)]),
       [1]
     ),
     '',
     ...(more.length ? [...table(more.map(([label, text]) => [label, dim(text)])), ''] : []),
-    ...unknown.map(({ key }) => wrap(`No price is known for ${key}, so it is counted like ${priceOf(key).like}.`, '  ')),
+    ...unknown.map((text) => wrap(text, '  ')),
     ...advice.flatMap(([title, text], i) => [wrap(`${bold(title)} ${text}`, `  ${i + 1}. `), '']),
     ...(advice.length ? [] : ['  Nothing here needs a change.', ''])
   ]
@@ -418,7 +435,8 @@ function chatsWithNotes() {
   return new Set(list(root).flatMap((folder) => list(join(root, folder))))
 }
 
-export async function check(days) {
+/** What `facts` and `report` need to know about each tool, from the logs of these days. */
+export async function gather(days) {
   const since = Date.now() - days * 86_400_000
   const read = async (tool, chat) => {
     const chats = []
@@ -442,10 +460,14 @@ export async function check(days) {
     saved: chatsWithNotes(),
     fast: fastMode(tool === 'claude')
   })
-  const lines = [
-    ...report('Claude Code', claude, about('claude', claudePlugins())),
-    ...report('Codex', codex, about('codex', codexPlugins()))
+  return [
+    ['Claude Code', claude, about('claude', claudePlugins())],
+    ['Codex', codex, about('codex', codexPlugins())]
   ]
+}
+
+export async function check(days) {
+  const lines = (await gather(days)).flatMap((tool) => report(...tool))
   let errors = ''
   try {
     errors = readFileSync(join(home(), 'errors.log'), 'utf8')

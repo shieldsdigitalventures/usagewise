@@ -83,6 +83,17 @@ codex plugin add usagewise@usagewise
 
 Then open Codex, type `/hooks` and approve the five Usagewise hooks. **Codex skips them, without a message, until you do, and again after every update of Usagewise.** That also goes for Codex chats inside other apps. `check` tells you when it happened. Then say "set up Usagewise" in a new chat.
 
+**Orca**
+
+Once it is installed as above, Usagewise also works in the chats and bots of [Orca](https://github.com/stablyai/orca). There is a panel for Orca's sidebar too. It shows what uses up your limits and what to change:
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/orca-dark.png">
+  <img width="380" alt="The Usagewise panel in Orca, with example numbers. 46% reading the chat again, 24% start-up text, 18% new text, 12% what the model wrote. Below stands what to change: let helpers think less, and start smaller." src="docs/orca-light.png">
+</picture>
+
+In Orca 1.4.248 or newer, open Settings, then Plugins, choose "Add plugin" and "From a Git URL…", and give it `https://github.com/shieldsdigitalventures/usagewise`. Orca asks you to approve full access, because the panel reads the logs on your computer. It changes nothing and sends nothing.
+
 **What it changes.** It adds five hooks, small programs that Claude Code or Codex runs at set moments. They give Claude Code chats the rule, keep your messages in `~/.usagewise`, and choose the model, effort and tools of the helpers your chat starts. In Codex a helper that Usagewise changed starts without asking you; `tune --helpers --undo` turns that off. Your settings stay as they are unless you run `tune --apply`. If you have [Ponytail](https://github.com/DietrichGebert/ponytail), our rule stays off, because the two say much the same.
 
 ## What you can ask for

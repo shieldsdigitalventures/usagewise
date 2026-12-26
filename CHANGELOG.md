@@ -1,5 +1,9 @@
 # Changes
 
+## 1.1.0
+
+- A panel for [Orca](https://github.com/stablyai/orca): what uses up your limits and what to change, in Orca's sidebar.
+
 ## 1.0.0
 
 The first public version. We used and tested 0.1 to 0.3 only ourselves.

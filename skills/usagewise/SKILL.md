@@ -3,7 +3,7 @@ name: usagewise
 description: Save Claude or Codex usage, set up Usagewise or local models, recall earlier chats, or read big files and logs cheaply.
 ---
 
-Everything here runs through one command. Use the first of these that works: `usagewise`, `node <this skill's folder>/../../bin/usagewise`, `npx -y github:shieldsdigitalventures/usagewise#v1.0.0`. The last one downloads Usagewise from GitHub; say so before you use it for the first time. `usagewise help <command>` shows the options of a command.
+Everything here runs through one command. Use the first of these that works: `usagewise`, `node <this skill's folder>/../../bin/usagewise`, `npx -y github:shieldsdigitalventures/usagewise#v1.1.0`. The last one downloads Usagewise from GitHub; say so before you use it for the first time. `usagewise help <command>` shows the options of a command.
 
 | The user                                    | Do this                                                                                                                                      |
 | ------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |

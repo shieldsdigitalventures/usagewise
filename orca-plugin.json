@@ -1,0 +1,36 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-plugin.v2.schema.json",
+  "manifestVersion": 2,
+  "execution": "trusted-worker",
+  "id": "usagewise",
+  "name": "Usagewise",
+  "version": "1.1.0",
+  "description": "See what uses up your Claude Code and Codex limits, and what to change.",
+  "author": {
+    "name": "Shields Digital Ventures",
+    "url": "https://sdvhq.com"
+  },
+  "repository": "https://github.com/shieldsdigitalventures/usagewise",
+  "license": "MIT",
+  "icon": "orca/art/icon.png",
+  "cover": {
+    "path": "orca/art/cover.jpg",
+    "alt": "Usagewise. Use less of your Claude Code and Codex limits, without repeating yourself."
+  },
+  "engines": {
+    "orca": ">=1.4.248"
+  },
+  "pluginApi": 1,
+  "main": "orca/worker.mjs",
+  "contributes": {
+    "panels": [
+      {
+        "id": "usage",
+        "title": "Usagewise",
+        "icon": "gauge",
+        "entry": "orca/panel.tsx",
+        "ui": "components"
+      }
+    ]
+  }
+}
